@@ -17,6 +17,8 @@ ENTRY = (
 )
 
 OUTPUT_PATH = os.path.join(os.environ.get("OUTPUT_DIR", "/output"), "entry.txt")
+# Output is a single fixed line written to OUTPUT_PATH (OUTPUT_DIR/entry.txt,
+# default /output/entry.txt); the path is the only thing that varies by run.
 
 
 def main() -> None:
